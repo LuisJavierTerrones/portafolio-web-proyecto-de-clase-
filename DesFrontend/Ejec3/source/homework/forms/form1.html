@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicios de Tablas y Formularios</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="exercise">
+                <h2>Ejercicio de Formularios (I)</h2>
+                <form>
+                    <fieldset>
+                        <legend>Datos fiscales</legend>
+                        <label>
+                            <input type="radio" name="fiscal" value="paro"> En paro
+                        </label>
+                        <label>
+                            <input type="radio" name="fiscal" value="autonomo"> Autónomo
+                        </label>
+                        <label>
+                            <input type="radio" name="fiscal" value="ajena"> Por c. ajena
+                        </label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Datos personales</legend>
+
+                        <label for="nombre">Nombre:
+                            <input type="text" id="nombre" name="nombre">
+                        </label>
+
+                        <label for="apellidos">Apellidos: 
+                            <input type="text" id="apellidos" name="apellidos">
+                        </label>
+                        
+                        <label for="sueldo">
+                            <label>Sueldo:
+                                <select id="sueldo" name="sueldo" size="3">
+                                <option>Más de 400 euros</option>
+                                <option>Menos de 400 euros</option>
+                                <option>Entre 400 y 800 euros</option>
+                            </select>
+                            </label>
+                        </label>
+                        
+                        <label>
+                            <input type="checkbox" name="enfermedad"> Con enfermedad profesional
+                        </label>
+                        <label>
+                            <input type="checkbox" name="padres"> Con padres a cargo
+                        </label>
+                        <label>
+                            <input type="checkbox" name="hijos"> Con hijos a cargo
+                        </label><br>
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>

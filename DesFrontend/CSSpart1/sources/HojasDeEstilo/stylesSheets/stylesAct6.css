@@ -1,0 +1,214 @@
+.nombre-pag{
+    background-color: rgb(43, 15, 255);
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+    font-style: italic;
+    color: white;
+}
+.button-nav{
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-color: #390037;
+  background-color: #ceeee9;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  max-width: 200px;
+  max-height: 120px;
+}
+.button-return{
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-color: #390037;
+  background-color: #ff6d50;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.title{
+    font-size: 12px;
+    color: blue;
+}
+
+.text{
+    font-size: 12px;
+    color: #aaaa;
+}
+
+.Act7{
+    max-width: 900px;
+}
+
+
+.text1Act7{
+    text-align: center;
+    color: green;
+}
+
+.text2Act7{
+    text-align: center;
+    color: red;
+}
+
+.tittleAct8{
+    letter-spacing: 10px;
+    word-spacing: 15px;
+    text-transform: uppercase;
+}
+.Act9{
+    color: blue;
+}
+.h1Act9{
+    font-family: "Times New Roman";
+}
+
+.h2Act9{
+    font-family: Courier;
+}
+
+.h3Act9{
+    font-family: arial;
+}
+
+.p_Act9{
+    font-family: Verdana;
+}
+
+.H1Act11 {
+  color: #003366;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.h2Act11 {
+  color: #004080;
+  font-family: Verdana, sans-serif;
+}
+
+.pAct11 {
+  color: #333333;
+  font-family: Georgia, serif;
+  text-align: justify;
+  line-height: 1.5;
+}
+
+.subrayado {
+  color: #00aa00;
+  text-decoration: underline;
+}
+
+.tachado {
+  color: #00aa00;
+  text-decoration: line-through;
+}
+
+.pregunta {
+    font-weight: bold;
+  font-family: Verdana;
+  font-size: 14px;
+  font-style: italic;
+  color: #0000aa;
+}
+
+.respuesta {
+  font-family: Verdana;
+  font-size: 12px;
+  font-style: normal;
+  text-align: justify;
+  color: #555555;
+}
+
+#cabecera {
+  background-color: #828282;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+#cuerpo {
+  background-color: #e1e1e1;
+  padding: 20px;
+}
+
+#pie {
+  background-color: #828282;
+  color: rgb(255, 221, 0);
+  text-align: center;
+  padding: 5px;
+}
+
+.h1Act14{
+    border-width: 2px;
+    border-style: solid;
+    border-color: #0000ff;
+}
+.h2Act14{
+    border-width: 2px;
+    border-style: dashed;
+    border-color: #0000ff;
+}
+.h3Act14{
+    border-width: 2px;
+    border-style: dotted;
+    border-color: #0000ff;
+}
+
+.h1Act15{
+    background-color: #fff3ad;
+    border-width: 2px;
+    border-top-style: dotted;
+    border-bottom-style: dotted;
+    border-color: #ff0000;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.h1Act16{
+    background-color: #9c9c9c;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-weight: bold;
+}
+
+.hAct17{
+    background-color: #d8d8d8;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.img1Act19{
+    background-image: url(../../../sources/inicio.jpg);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: 100%;
+}
+.img2Act19{
+    background-image: url(../../../../../sources/img/inicio.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100%;
+}
+
+.h1Act20{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+.h2Act20{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+}
+.h3Act20{
+    font-weight: lighter;
+    color: gray;
+}

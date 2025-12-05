@@ -1,0 +1,16 @@
+.botton {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-color: #390037;
+  background-color: #ceeee9;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.links{
+  background-color: rgb(239, 216, 251);
+}
+

@@ -1,0 +1,33 @@
+.nombre-pag{
+    background-color: rgb(43, 15, 255);
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+    font-style: italic;
+    color: white;
+}
+
+.button-return{
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-color: #390037;
+  background-color: #ff6d50;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+h1{
+  font-family: arial, sans-serif;
+}
+
+h2{
+  font-family: "Arial Black", sans-serif;
+}
+
+h3{
+  font-family: "Arial Narrow", sans-serif;
+}

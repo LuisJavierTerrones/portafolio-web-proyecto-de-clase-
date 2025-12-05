@@ -1,0 +1,73 @@
+.nombre-pag{
+    background-color: rgb(43, 15, 255);
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+    font-style: italic;
+    color: white;
+}
+
+h1{
+  font-family: arial, sans-serif;
+}
+
+h2{
+  font-family: "Arial Black", sans-serif;
+}
+
+h3{
+  font-family: "Arial Narrow", sans-serif;
+}
+
+.Act h6{
+  color: #0400ff;
+}
+
+.button-nav{
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-color: #390037;
+  background-color: #ceeee9;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  max-width: 200px;
+  max-height: 120px;
+}
+.button-return{
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-color: #390037;
+  background-color: #ff6d50;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.b{
+  background-color: #ceeee9;
+  color: black;
+  display: inline-block;
+  text-decoration: none;
+    width: 15rem;
+    height: 4rem;
+    padding: .5rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
+    gap: .5rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: background, transform .4s ease;
+    cursor: pointer;
+    font-weight: bold;
+}
+.span{
+    color: white;
+}
